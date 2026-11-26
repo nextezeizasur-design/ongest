@@ -522,7 +522,7 @@ export default function NewEvaluationPage() {
       </header>
 
       <div className="flex flex-1 overflow-hidden">
-        <div className="flex-1 overflow-y-auto p-6 space-y-6">
+        <div className="relative flex-1 overflow-y-auto p-6 space-y-6">
 
           {draftPending && (
             <div className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800 flex flex-wrap items-center justify-between gap-3">

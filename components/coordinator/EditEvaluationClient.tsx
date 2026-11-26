@@ -300,7 +300,7 @@ export default function EditEvaluationClient({ evaluation: ev, questions: dbQs, 
 
       <div className="flex flex-1 overflow-hidden">
         {/* Main */}
-        <div className="flex-1 overflow-y-auto p-6 space-y-6">
+        <div className="relative flex-1 overflow-y-auto p-6 space-y-6">
           {error && <p className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>}
 
           <div className="card space-y-4">
